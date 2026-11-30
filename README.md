@@ -1,1 +1,0 @@
-# kzplabs_Andrukhiv
